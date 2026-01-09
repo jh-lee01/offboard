@@ -10,7 +10,7 @@ import numpy as np
 FLOATING_SPEED = 0.5
 MOVING_SPEED = 1.5
 NAN = float('nan')
-TAKEOFF_HEIGHT = -3
+TAKEOFF_HEIGHT = -1.5
 
 def wrap_to_pi(a: float) -> float:
     """wrap angle to [-pi, pi]."""
